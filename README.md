@@ -4,12 +4,16 @@ As a vehicle travels through a city, small errors in camera motion estimates can
 
 ![Overview of roadside-aided drift correction in urban scenes](figures/contribution_overview.png)
 
-## Reconstruction videos
+## Reconstruction demo
 
-Each clip shows the camera view and 3D reconstruction alongside the estimated trajectories and ground truth. Stars mark roadside LiDAR stations.
+[**▶ Watch the full demo on YouTube**](https://youtu.be/1LfM2ltFIs4) · 45 seconds
 
-- [Urban 1 · Hong Kong Science Park](videos/science-park.mp4) (20.2 s)
-- [Urban 2 · Kowloon East](videos/kowloon-east.mp4) (24.7 s)
+The demo shows each camera view alongside the 3D reconstruction and compares the estimated trajectories with ground truth. Stars mark roadside LiDAR stations.
+
+| Route | Watch on YouTube | Original clip |
+| --- | --- | --- |
+| Urban 1 · Hong Kong Science Park | [▶ 0:00](https://youtu.be/1LfM2ltFIs4?t=0) | [MP4 · 20.2 s](videos/science-park.mp4) |
+| Urban 2 · Kowloon East | [▶ 0:20](https://youtu.be/1LfM2ltFIs4?t=20) | [MP4 · 24.7 s](videos/kowloon-east.mp4) |
 
 ## How it works
 
