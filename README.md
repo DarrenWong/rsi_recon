@@ -15,3 +15,7 @@ We match roadside vehicle tracks to the onboard GNSS positions. A pose graph com
 The left panels compare trajectories on Urban 1 and Urban 2. The right panels show per-frame 3D error on a logarithmic scale. Stars mark roadside stations and shaded intervals indicate accepted passes.
 
 ![Full-route trajectories and per-frame 3D errors for both urban recordings](figures/full_sequence_trajectory.png)
+
+## Implementation
+
+Our implementation will be publicly released to benefit the research community.
