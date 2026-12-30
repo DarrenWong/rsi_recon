@@ -6,7 +6,11 @@ As a vehicle travels through a city, small errors in camera motion estimates can
 
 ## Reconstruction demo
 
-[**▶ Watch the full demo on YouTube**](https://youtu.be/1LfM2ltFIs4) · 45 seconds
+[![Watch the Hong Kong reconstruction demo on YouTube](figures/demo.jpg)](https://youtu.be/1LfM2ltFIs4)
+
+[**▶ Watch the full demo on YouTube**](https://youtu.be/1LfM2ltFIs4) · 45 seconds · [Download the offline player](./Demo.html?raw=true)
+
+Double-click the downloaded HTML file to open it in your browser. Double-click the video for full screen.
 
 The demo shows each camera view alongside the 3D reconstruction and compares the estimated trajectories with ground truth. Stars mark roadside LiDAR stations.
 
@@ -20,12 +24,6 @@ The demo shows each camera view alongside the 3D reconstruction and compares the
 We match roadside vehicle tracks to the onboard GNSS positions. A pose graph combines the resulting position anchors with GNSS measurements and relative camera poses to place local point maps in a common geographic frame.
 
 ![System diagram showing how relative poses, GNSS and roadside anchors are combined](figures/framework_overview.png)
-
-## Trajectories and 3D error
-
-The left panels compare trajectories on Urban 1 and Urban 2. The right panels show per-frame 3D error on a logarithmic scale. Stars mark roadside stations and shaded intervals indicate accepted passes.
-
-![Full-route trajectories and per-frame 3D errors for both urban recordings](figures/full_sequence_trajectory.png)
 
 ## Implementation
 
