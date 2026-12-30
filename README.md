@@ -4,6 +4,13 @@ As a vehicle travels through a city, small errors in camera motion estimates can
 
 ![Overview of roadside-aided drift correction in urban scenes](figures/contribution_overview.png)
 
+## Reconstruction videos
+
+Each clip shows the camera view and 3D reconstruction alongside the estimated trajectories and ground truth. Stars mark roadside LiDAR stations.
+
+- [Urban 1 · Hong Kong Science Park](videos/science-park.mp4) (20.2 s)
+- [Urban 2 · Kowloon East](videos/kowloon-east.mp4) (24.7 s)
+
 ## How it works
 
 We match roadside vehicle tracks to the onboard GNSS positions. A pose graph combines the resulting position anchors with GNSS measurements and relative camera poses to place local point maps in a common geographic frame.
