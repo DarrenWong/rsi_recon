@@ -2,7 +2,8 @@
 
 <h3>Roadside-Aided Drift Correction for Streaming Visual Reconstruction</h3>
 
-<a href="2612.48154v1.pdf"><img src="https://img.shields.io/badge/Archive-v1-398149?logo=github&amp;logoColor=white" alt="Archive v1 · arXiv:2612.48154 PDF"></a>
+<a href="2612.48154v1.pdf"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b?logo=github&amp;logoColor=white" alt="Paper PDF (v1)"></a>
+<a href="https://arxiv.org/abs/2612.48154"><img src="https://img.shields.io/badge/arXiv-2612.48154-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv:2612.48154"></a>
 
 </div>
 
