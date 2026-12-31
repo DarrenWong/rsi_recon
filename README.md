@@ -1,5 +1,7 @@
 # Roadside-Aided Drift Correction for Streaming Visual Reconstruction
 
+[**arXiv:2612.48154**](https://arxiv.org/abs/2612.48154) · [Latest PDF](https://arxiv.org/pdf/2612.48154) · [Archived PDF (v1)](2612.48154v1.pdf) · [Video demo](#reconstruction-demo)
+
 As a vehicle travels through a city, small errors in camera motion estimates can accumulate and shift the reconstructed map. We use roadside LiDAR observations of the vehicle to correct this drift.
 
 ![Overview of roadside-aided drift correction in urban scenes](figures/contribution_overview.png)
